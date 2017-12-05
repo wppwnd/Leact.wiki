@@ -1,1 +1,1 @@
-![]( Leact/doci/general_functionality.png )
+![](https://github.com/wppwnd/Leact/blob/master/doci/general_functionality.png)
