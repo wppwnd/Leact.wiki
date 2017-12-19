@@ -17,3 +17,4 @@
 * Leap_Motion_Interaction_Engine_1.1.0
 * Kinect-v2-with-MS-SDK-v2.11.1
 
+Es kommt zu Problemen zwischen Kinect-v2-SDK und Leap_Motion examples. Deswegen müssen aus den Examples das example 3 und 7 entfernt werden.
