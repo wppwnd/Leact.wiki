@@ -8,4 +8,5 @@ Hand-states von Kinect verwenden um z.b. ein Click event selbst zu schreiben.
 
 
 andere Scripte per component holen
+
 [call another script from script](https://unity3d.com/de/learn/tutorials/topics/scripting/getcomponent)
